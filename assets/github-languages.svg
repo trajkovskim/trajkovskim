@@ -1,88 +1,88 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="988" viewBox="0 0 900 988" fill="none" role="img" aria-labelledby="title description">
   <title id="title">GitHub language distribution</title>
-  <desc id="description">C 55.86%; C++ 14.59%; TypeScript 10.11%; JavaScript 4.15%; Java 2.85%; CSS 1.89%; Makefile 1.74%; Swift 1.50%; Assembly 1.28%; C# 1.15%; Dart 1.10%; Ruby 1.04%; HTML 0.59%; Vue 0.54%; Svelte 0.48%; Python 0.44%; Kotlin 0.30%; CMake 0.13%; Astro 0.08%; Cypher 0.05%; Go 0.04%; Dockerfile 0.04%; Shell 0.03%; Batchfile 0.01%; Objective-C 0.01%; GLSL 0.00%; Mako 0.00%; ASP.NET 0.00%</desc>
-  <circle cx="450.0" cy="182.0" r="150" stroke="hsl(0 68% 66%)" stroke-width="40" stroke-dasharray="526.470 416.007" stroke-dashoffset="-0.000" transform="rotate(-90 450.0 182.0)"/>
-  <circle cx="450.0" cy="182.0" r="150" stroke="hsl(138 68% 66%)" stroke-width="40" stroke-dasharray="137.519 804.959" stroke-dashoffset="-526.470" transform="rotate(-90 450.0 182.0)"/>
-  <circle cx="450.0" cy="182.0" r="150" stroke="hsl(275 68% 66%)" stroke-width="40" stroke-dasharray="95.272 847.206" stroke-dashoffset="-663.989" transform="rotate(-90 450.0 182.0)"/>
-  <circle cx="450.0" cy="182.0" r="150" stroke="hsl(53 68% 66%)" stroke-width="40" stroke-dasharray="39.085 903.393" stroke-dashoffset="-759.261" transform="rotate(-90 450.0 182.0)"/>
-  <circle cx="450.0" cy="182.0" r="150" stroke="hsl(190 68% 66%)" stroke-width="40" stroke-dasharray="26.900 915.578" stroke-dashoffset="-798.346" transform="rotate(-90 450.0 182.0)"/>
-  <circle cx="450.0" cy="182.0" r="150" stroke="hsl(328 68% 66%)" stroke-width="40" stroke-dasharray="17.798 924.680" stroke-dashoffset="-825.246" transform="rotate(-90 450.0 182.0)"/>
-  <circle cx="450.0" cy="182.0" r="150" stroke="hsl(105 68% 66%)" stroke-width="40" stroke-dasharray="16.424 926.054" stroke-dashoffset="-843.044" transform="rotate(-90 450.0 182.0)"/>
-  <circle cx="450.0" cy="182.0" r="150" stroke="hsl(243 68% 66%)" stroke-width="40" stroke-dasharray="14.160 928.318" stroke-dashoffset="-859.468" transform="rotate(-90 450.0 182.0)"/>
-  <circle cx="450.0" cy="182.0" r="150" stroke="hsl(20 68% 66%)" stroke-width="40" stroke-dasharray="12.018 930.460" stroke-dashoffset="-873.628" transform="rotate(-90 450.0 182.0)"/>
-  <circle cx="450.0" cy="182.0" r="150" stroke="hsl(158 68% 66%)" stroke-width="40" stroke-dasharray="10.845 931.632" stroke-dashoffset="-885.646" transform="rotate(-90 450.0 182.0)"/>
-  <circle cx="450.0" cy="182.0" r="150" stroke="hsl(295 68% 66%)" stroke-width="40" stroke-dasharray="10.326 932.152" stroke-dashoffset="-896.491" transform="rotate(-90 450.0 182.0)"/>
-  <circle cx="450.0" cy="182.0" r="150" stroke="hsl(73 68% 66%)" stroke-width="40" stroke-dasharray="9.769 932.709" stroke-dashoffset="-906.816" transform="rotate(-90 450.0 182.0)"/>
-  <circle cx="450.0" cy="182.0" r="150" stroke="hsl(210 68% 66%)" stroke-width="40" stroke-dasharray="5.529 936.949" stroke-dashoffset="-916.585" transform="rotate(-90 450.0 182.0)"/>
-  <circle cx="450.0" cy="182.0" r="150" stroke="hsl(348 68% 66%)" stroke-width="40" stroke-dasharray="5.083 937.395" stroke-dashoffset="-922.114" transform="rotate(-90 450.0 182.0)"/>
-  <circle cx="450.0" cy="182.0" r="150" stroke="hsl(125 68% 66%)" stroke-width="40" stroke-dasharray="4.535 937.943" stroke-dashoffset="-927.197" transform="rotate(-90 450.0 182.0)"/>
-  <circle cx="450.0" cy="182.0" r="150" stroke="hsl(263 68% 66%)" stroke-width="40" stroke-dasharray="4.144 938.334" stroke-dashoffset="-931.731" transform="rotate(-90 450.0 182.0)"/>
-  <circle cx="450.0" cy="182.0" r="150" stroke="hsl(40 68% 66%)" stroke-width="40" stroke-dasharray="2.847 939.630" stroke-dashoffset="-935.875" transform="rotate(-90 450.0 182.0)"/>
-  <circle cx="450.0" cy="182.0" r="150" stroke="hsl(178 68% 66%)" stroke-width="40" stroke-dasharray="1.252 941.226" stroke-dashoffset="-938.722" transform="rotate(-90 450.0 182.0)"/>
-  <circle cx="450.0" cy="182.0" r="150" stroke="hsl(315 68% 66%)" stroke-width="40" stroke-dasharray="0.777 941.701" stroke-dashoffset="-939.974" transform="rotate(-90 450.0 182.0)"/>
-  <circle cx="450.0" cy="182.0" r="150" stroke="hsl(93 68% 66%)" stroke-width="40" stroke-dasharray="0.466 942.012" stroke-dashoffset="-940.751" transform="rotate(-90 450.0 182.0)"/>
-  <circle cx="450.0" cy="182.0" r="150" stroke="hsl(230 68% 66%)" stroke-width="40" stroke-dasharray="0.412 942.066" stroke-dashoffset="-941.217" transform="rotate(-90 450.0 182.0)"/>
-  <circle cx="450.0" cy="182.0" r="150" stroke="hsl(8 68% 66%)" stroke-width="40" stroke-dasharray="0.379 942.099" stroke-dashoffset="-941.629" transform="rotate(-90 450.0 182.0)"/>
-  <circle cx="450.0" cy="182.0" r="150" stroke="hsl(145 68% 66%)" stroke-width="40" stroke-dasharray="0.279 942.198" stroke-dashoffset="-942.008" transform="rotate(-90 450.0 182.0)"/>
-  <circle cx="450.0" cy="182.0" r="150" stroke="hsl(283 68% 66%)" stroke-width="40" stroke-dasharray="0.072 942.406" stroke-dashoffset="-942.287" transform="rotate(-90 450.0 182.0)"/>
-  <circle cx="450.0" cy="182.0" r="150" stroke="hsl(60 68% 66%)" stroke-width="40" stroke-dasharray="0.051 942.427" stroke-dashoffset="-942.360" transform="rotate(-90 450.0 182.0)"/>
-  <circle cx="450.0" cy="182.0" r="150" stroke="hsl(198 68% 66%)" stroke-width="40" stroke-dasharray="0.035 942.443" stroke-dashoffset="-942.411" transform="rotate(-90 450.0 182.0)"/>
-  <circle cx="450.0" cy="182.0" r="150" stroke="hsl(335 68% 66%)" stroke-width="40" stroke-dasharray="0.027 942.451" stroke-dashoffset="-942.446" transform="rotate(-90 450.0 182.0)"/>
+  <desc id="description">C 57.10%; C++ 14.92%; TypeScript 8.48%; JavaScript 4.23%; Java 2.92%; Makefile 1.78%; CSS 1.58%; Swift 1.54%; Assembly 1.30%; C# 1.18%; Dart 1.12%; Ruby 1.06%; HTML 0.60%; Vue 0.55%; Svelte 0.49%; Python 0.45%; Kotlin 0.31%; CMake 0.14%; Astro 0.08%; Cypher 0.05%; Go 0.04%; Dockerfile 0.03%; Shell 0.03%; Batchfile 0.01%; Objective-C 0.01%; GLSL 0.00%; Mako 0.00%; ASP.NET 0.00%</desc>
+  <circle cx="450.0" cy="182.0" r="150" stroke="hsl(0 68% 66%)" stroke-width="40" stroke-dasharray="538.194 404.284" stroke-dashoffset="-0.000" transform="rotate(-90 450.0 182.0)"/>
+  <circle cx="450.0" cy="182.0" r="150" stroke="hsl(138 68% 66%)" stroke-width="40" stroke-dasharray="140.581 801.897" stroke-dashoffset="-538.194" transform="rotate(-90 450.0 182.0)"/>
+  <circle cx="450.0" cy="182.0" r="150" stroke="hsl(275 68% 66%)" stroke-width="40" stroke-dasharray="79.880 862.597" stroke-dashoffset="-678.775" transform="rotate(-90 450.0 182.0)"/>
+  <circle cx="450.0" cy="182.0" r="150" stroke="hsl(53 68% 66%)" stroke-width="40" stroke-dasharray="39.880 902.598" stroke-dashoffset="-758.655" transform="rotate(-90 450.0 182.0)"/>
+  <circle cx="450.0" cy="182.0" r="150" stroke="hsl(190 68% 66%)" stroke-width="40" stroke-dasharray="27.499 914.979" stroke-dashoffset="-798.535" transform="rotate(-90 450.0 182.0)"/>
+  <circle cx="450.0" cy="182.0" r="150" stroke="hsl(328 68% 66%)" stroke-width="40" stroke-dasharray="16.790 925.688" stroke-dashoffset="-826.034" transform="rotate(-90 450.0 182.0)"/>
+  <circle cx="450.0" cy="182.0" r="150" stroke="hsl(105 68% 66%)" stroke-width="40" stroke-dasharray="14.900 927.578" stroke-dashoffset="-842.824" transform="rotate(-90 450.0 182.0)"/>
+  <circle cx="450.0" cy="182.0" r="150" stroke="hsl(243 68% 66%)" stroke-width="40" stroke-dasharray="14.475 928.003" stroke-dashoffset="-857.723" transform="rotate(-90 450.0 182.0)"/>
+  <circle cx="450.0" cy="182.0" r="150" stroke="hsl(20 68% 66%)" stroke-width="40" stroke-dasharray="12.285 930.192" stroke-dashoffset="-872.198" transform="rotate(-90 450.0 182.0)"/>
+  <circle cx="450.0" cy="182.0" r="150" stroke="hsl(158 68% 66%)" stroke-width="40" stroke-dasharray="11.087 931.391" stroke-dashoffset="-884.484" transform="rotate(-90 450.0 182.0)"/>
+  <circle cx="450.0" cy="182.0" r="150" stroke="hsl(295 68% 66%)" stroke-width="40" stroke-dasharray="10.556 931.922" stroke-dashoffset="-895.571" transform="rotate(-90 450.0 182.0)"/>
+  <circle cx="450.0" cy="182.0" r="150" stroke="hsl(73 68% 66%)" stroke-width="40" stroke-dasharray="9.986 932.492" stroke-dashoffset="-906.126" transform="rotate(-90 450.0 182.0)"/>
+  <circle cx="450.0" cy="182.0" r="150" stroke="hsl(210 68% 66%)" stroke-width="40" stroke-dasharray="5.626 936.852" stroke-dashoffset="-916.112" transform="rotate(-90 450.0 182.0)"/>
+  <circle cx="450.0" cy="182.0" r="150" stroke="hsl(348 68% 66%)" stroke-width="40" stroke-dasharray="5.196 937.282" stroke-dashoffset="-921.738" transform="rotate(-90 450.0 182.0)"/>
+  <circle cx="450.0" cy="182.0" r="150" stroke="hsl(125 68% 66%)" stroke-width="40" stroke-dasharray="4.636 937.842" stroke-dashoffset="-926.934" transform="rotate(-90 450.0 182.0)"/>
+  <circle cx="450.0" cy="182.0" r="150" stroke="hsl(263 68% 66%)" stroke-width="40" stroke-dasharray="4.236 938.242" stroke-dashoffset="-931.570" transform="rotate(-90 450.0 182.0)"/>
+  <circle cx="450.0" cy="182.0" r="150" stroke="hsl(40 68% 66%)" stroke-width="40" stroke-dasharray="2.911 939.567" stroke-dashoffset="-935.806" transform="rotate(-90 450.0 182.0)"/>
+  <circle cx="450.0" cy="182.0" r="150" stroke="hsl(178 68% 66%)" stroke-width="40" stroke-dasharray="1.280 941.198" stroke-dashoffset="-938.717" transform="rotate(-90 450.0 182.0)"/>
+  <circle cx="450.0" cy="182.0" r="150" stroke="hsl(315 68% 66%)" stroke-width="40" stroke-dasharray="0.794 941.684" stroke-dashoffset="-939.996" transform="rotate(-90 450.0 182.0)"/>
+  <circle cx="450.0" cy="182.0" r="150" stroke="hsl(93 68% 66%)" stroke-width="40" stroke-dasharray="0.476 942.001" stroke-dashoffset="-940.791" transform="rotate(-90 450.0 182.0)"/>
+  <circle cx="450.0" cy="182.0" r="150" stroke="hsl(230 68% 66%)" stroke-width="40" stroke-dasharray="0.421 942.057" stroke-dashoffset="-941.267" transform="rotate(-90 450.0 182.0)"/>
+  <circle cx="450.0" cy="182.0" r="150" stroke="hsl(8 68% 66%)" stroke-width="40" stroke-dasharray="0.309 942.168" stroke-dashoffset="-941.688" transform="rotate(-90 450.0 182.0)"/>
+  <circle cx="450.0" cy="182.0" r="150" stroke="hsl(145 68% 66%)" stroke-width="40" stroke-dasharray="0.286 942.192" stroke-dashoffset="-941.997" transform="rotate(-90 450.0 182.0)"/>
+  <circle cx="450.0" cy="182.0" r="150" stroke="hsl(283 68% 66%)" stroke-width="40" stroke-dasharray="0.074 942.404" stroke-dashoffset="-942.283" transform="rotate(-90 450.0 182.0)"/>
+  <circle cx="450.0" cy="182.0" r="150" stroke="hsl(60 68% 66%)" stroke-width="40" stroke-dasharray="0.052 942.425" stroke-dashoffset="-942.357" transform="rotate(-90 450.0 182.0)"/>
+  <circle cx="450.0" cy="182.0" r="150" stroke="hsl(198 68% 66%)" stroke-width="40" stroke-dasharray="0.036 942.442" stroke-dashoffset="-942.409" transform="rotate(-90 450.0 182.0)"/>
+  <circle cx="450.0" cy="182.0" r="150" stroke="hsl(335 68% 66%)" stroke-width="40" stroke-dasharray="0.027 942.451" stroke-dashoffset="-942.445" transform="rotate(-90 450.0 182.0)"/>
   <circle cx="450.0" cy="182.0" r="150" stroke="hsl(113 68% 66%)" stroke-width="40" stroke-dasharray="0.006 942.472" stroke-dashoffset="-942.472" transform="rotate(-90 450.0 182.0)"/>
   <circle cx="130" cy="384" r="7" fill="hsl(0 68% 66%)"/>
   <text x="142" y="390" fill="#e6edf3" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif" font-size="18">C</text>
-  <text x="770" y="390" text-anchor="end" fill="#9ba8c7" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif" font-size="16">55.86%</text>
+  <text x="770" y="390" text-anchor="end" fill="#9ba8c7" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif" font-size="16">57.10%</text>
   <circle cx="130" cy="405" r="7" fill="hsl(138 68% 66%)"/>
   <text x="142" y="411" fill="#e6edf3" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif" font-size="18">C++</text>
-  <text x="770" y="411" text-anchor="end" fill="#9ba8c7" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif" font-size="16">14.59%</text>
+  <text x="770" y="411" text-anchor="end" fill="#9ba8c7" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif" font-size="16">14.92%</text>
   <circle cx="130" cy="426" r="7" fill="hsl(275 68% 66%)"/>
   <text x="142" y="432" fill="#e6edf3" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif" font-size="18">TypeScript</text>
-  <text x="770" y="432" text-anchor="end" fill="#9ba8c7" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif" font-size="16">10.11%</text>
+  <text x="770" y="432" text-anchor="end" fill="#9ba8c7" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif" font-size="16">8.48%</text>
   <circle cx="130" cy="447" r="7" fill="hsl(53 68% 66%)"/>
   <text x="142" y="453" fill="#e6edf3" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif" font-size="18">JavaScript</text>
-  <text x="770" y="453" text-anchor="end" fill="#9ba8c7" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif" font-size="16">4.15%</text>
+  <text x="770" y="453" text-anchor="end" fill="#9ba8c7" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif" font-size="16">4.23%</text>
   <circle cx="130" cy="468" r="7" fill="hsl(190 68% 66%)"/>
   <text x="142" y="474" fill="#e6edf3" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif" font-size="18">Java</text>
-  <text x="770" y="474" text-anchor="end" fill="#9ba8c7" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif" font-size="16">2.85%</text>
+  <text x="770" y="474" text-anchor="end" fill="#9ba8c7" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif" font-size="16">2.92%</text>
   <circle cx="130" cy="489" r="7" fill="hsl(328 68% 66%)"/>
-  <text x="142" y="495" fill="#e6edf3" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif" font-size="18">CSS</text>
-  <text x="770" y="495" text-anchor="end" fill="#9ba8c7" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif" font-size="16">1.89%</text>
+  <text x="142" y="495" fill="#e6edf3" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif" font-size="18">Makefile</text>
+  <text x="770" y="495" text-anchor="end" fill="#9ba8c7" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif" font-size="16">1.78%</text>
   <circle cx="130" cy="510" r="7" fill="hsl(105 68% 66%)"/>
-  <text x="142" y="516" fill="#e6edf3" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif" font-size="18">Makefile</text>
-  <text x="770" y="516" text-anchor="end" fill="#9ba8c7" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif" font-size="16">1.74%</text>
+  <text x="142" y="516" fill="#e6edf3" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif" font-size="18">CSS</text>
+  <text x="770" y="516" text-anchor="end" fill="#9ba8c7" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif" font-size="16">1.58%</text>
   <circle cx="130" cy="531" r="7" fill="hsl(243 68% 66%)"/>
   <text x="142" y="537" fill="#e6edf3" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif" font-size="18">Swift</text>
-  <text x="770" y="537" text-anchor="end" fill="#9ba8c7" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif" font-size="16">1.50%</text>
+  <text x="770" y="537" text-anchor="end" fill="#9ba8c7" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif" font-size="16">1.54%</text>
   <circle cx="130" cy="552" r="7" fill="hsl(20 68% 66%)"/>
   <text x="142" y="558" fill="#e6edf3" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif" font-size="18">Assembly</text>
-  <text x="770" y="558" text-anchor="end" fill="#9ba8c7" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif" font-size="16">1.28%</text>
+  <text x="770" y="558" text-anchor="end" fill="#9ba8c7" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif" font-size="16">1.30%</text>
   <circle cx="130" cy="573" r="7" fill="hsl(158 68% 66%)"/>
   <text x="142" y="579" fill="#e6edf3" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif" font-size="18">C#</text>
-  <text x="770" y="579" text-anchor="end" fill="#9ba8c7" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif" font-size="16">1.15%</text>
+  <text x="770" y="579" text-anchor="end" fill="#9ba8c7" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif" font-size="16">1.18%</text>
   <circle cx="130" cy="594" r="7" fill="hsl(295 68% 66%)"/>
   <text x="142" y="600" fill="#e6edf3" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif" font-size="18">Dart</text>
-  <text x="770" y="600" text-anchor="end" fill="#9ba8c7" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif" font-size="16">1.10%</text>
+  <text x="770" y="600" text-anchor="end" fill="#9ba8c7" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif" font-size="16">1.12%</text>
   <circle cx="130" cy="615" r="7" fill="hsl(73 68% 66%)"/>
   <text x="142" y="621" fill="#e6edf3" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif" font-size="18">Ruby</text>
-  <text x="770" y="621" text-anchor="end" fill="#9ba8c7" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif" font-size="16">1.04%</text>
+  <text x="770" y="621" text-anchor="end" fill="#9ba8c7" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif" font-size="16">1.06%</text>
   <circle cx="130" cy="636" r="7" fill="hsl(210 68% 66%)"/>
   <text x="142" y="642" fill="#e6edf3" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif" font-size="18">HTML</text>
-  <text x="770" y="642" text-anchor="end" fill="#9ba8c7" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif" font-size="16">0.59%</text>
+  <text x="770" y="642" text-anchor="end" fill="#9ba8c7" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif" font-size="16">0.60%</text>
   <circle cx="130" cy="657" r="7" fill="hsl(348 68% 66%)"/>
   <text x="142" y="663" fill="#e6edf3" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif" font-size="18">Vue</text>
-  <text x="770" y="663" text-anchor="end" fill="#9ba8c7" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif" font-size="16">0.54%</text>
+  <text x="770" y="663" text-anchor="end" fill="#9ba8c7" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif" font-size="16">0.55%</text>
   <circle cx="130" cy="678" r="7" fill="hsl(125 68% 66%)"/>
   <text x="142" y="684" fill="#e6edf3" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif" font-size="18">Svelte</text>
-  <text x="770" y="684" text-anchor="end" fill="#9ba8c7" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif" font-size="16">0.48%</text>
+  <text x="770" y="684" text-anchor="end" fill="#9ba8c7" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif" font-size="16">0.49%</text>
   <circle cx="130" cy="699" r="7" fill="hsl(263 68% 66%)"/>
   <text x="142" y="705" fill="#e6edf3" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif" font-size="18">Python</text>
-  <text x="770" y="705" text-anchor="end" fill="#9ba8c7" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif" font-size="16">0.44%</text>
+  <text x="770" y="705" text-anchor="end" fill="#9ba8c7" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif" font-size="16">0.45%</text>
   <circle cx="130" cy="720" r="7" fill="hsl(40 68% 66%)"/>
   <text x="142" y="726" fill="#e6edf3" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif" font-size="18">Kotlin</text>
-  <text x="770" y="726" text-anchor="end" fill="#9ba8c7" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif" font-size="16">0.30%</text>
+  <text x="770" y="726" text-anchor="end" fill="#9ba8c7" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif" font-size="16">0.31%</text>
   <circle cx="130" cy="741" r="7" fill="hsl(178 68% 66%)"/>
   <text x="142" y="747" fill="#e6edf3" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif" font-size="18">CMake</text>
-  <text x="770" y="747" text-anchor="end" fill="#9ba8c7" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif" font-size="16">0.13%</text>
+  <text x="770" y="747" text-anchor="end" fill="#9ba8c7" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif" font-size="16">0.14%</text>
   <circle cx="130" cy="762" r="7" fill="hsl(315 68% 66%)"/>
   <text x="142" y="768" fill="#e6edf3" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif" font-size="18">Astro</text>
   <text x="770" y="768" text-anchor="end" fill="#9ba8c7" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif" font-size="16">0.08%</text>
@@ -94,7 +94,7 @@
   <text x="770" y="810" text-anchor="end" fill="#9ba8c7" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif" font-size="16">0.04%</text>
   <circle cx="130" cy="825" r="7" fill="hsl(8 68% 66%)"/>
   <text x="142" y="831" fill="#e6edf3" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif" font-size="18">Dockerfile</text>
-  <text x="770" y="831" text-anchor="end" fill="#9ba8c7" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif" font-size="16">0.04%</text>
+  <text x="770" y="831" text-anchor="end" fill="#9ba8c7" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif" font-size="16">0.03%</text>
   <circle cx="130" cy="846" r="7" fill="hsl(145 68% 66%)"/>
   <text x="142" y="852" fill="#e6edf3" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif" font-size="18">Shell</text>
   <text x="770" y="852" text-anchor="end" fill="#9ba8c7" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif" font-size="16">0.03%</text>
